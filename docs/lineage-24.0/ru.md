@@ -17,6 +17,8 @@
    ```
 2. Выберите **Меню → ADB и Sideload**.
 
+    **Желательно установить флажок "Reflash OrangeFox after flashing a ROM" (Переустановить OrangeFox после прошивки ROM). Иначе OrangeFox будет заменён на рекавери LineageOS.**
+
 3. Установите ZIP-файл через Sideload:
    ```sh
    adb sideload <filename.zip>

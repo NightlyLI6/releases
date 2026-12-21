@@ -18,6 +18,8 @@
 
 2. Select **Menu → ADB & Sideload**.
 
+    **It is recommended to check the "Reflash OrangeFox after flashing a ROM" option. Otherwise, LineageOS recovery will replace OrangeFox.**
+
 3. Sideload the ZIP:
 
    ```sh
